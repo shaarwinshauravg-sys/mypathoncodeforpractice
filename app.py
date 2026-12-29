@@ -38,7 +38,7 @@ PAGE = """<!doctype html>
 <body>
   <main>
     <div class="tag">PYTHON · AZURE APP SERVICE</div>
-    <h1>Welcome to your web app</h1>
+    <h1>Welcome to your web app for practice purpose</h1>
     <p>This is a small Python application. Enter your name below to try it.</p>
     <form method="post" action="/">
       <label for="name">Your name</label>
